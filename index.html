@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>document.documentElement.classList.add("js")</script>
+<title>I Am Watchman | VR horror for Meta Quest by Examob</title>
+<meta name="description" content="I Am Watchman is a quiet psychological horror game for Meta Quest. Check the papers, watch the faces and hold the gate until dawn. Coming February 2027 from Examob.">
+<link rel="canonical" href="https://examob.com/">
+<meta name="theme-color" content="#0B0E12">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Examob">
+<meta property="og:title" content="I Am Watchman | VR horror for Meta Quest by Examob">
+<meta property="og:description" content="I Am Watchman is a quiet psychological horror game for Meta Quest. Check the papers, watch the faces and hold the gate until dawn. Coming February 2027 from Examob.">
+<meta property="og:url" content="https://examob.com/">
+<meta property="og:image" content="https://examob.com/assets/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A lit guard booth and lowered barrier on a snowy road at night, with a figure standing under a distant street lamp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="I Am Watchman | VR horror for Meta Quest by Examob">
+<meta name="twitter:description" content="I Am Watchman is a quiet psychological horror game for Meta Quest. Check the papers, watch the faces and hold the gate until dawn. Coming February 2027 from Examob.">
+<meta name="twitter:image" content="https://examob.com/assets/share.jpg">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"VideoGame","name":"I Am Watchman","alternateName":"I Am Watchman: Night Guard Horror VR","description":"I Am Watchman is a quiet psychological horror game for Meta Quest. Check the papers, watch the faces and hold the gate until dawn. Coming February 2027 from Examob.","genre":["Psychological horror","Simulation"],"gamePlatform":"Meta Quest","url":"https://examob.com/","image":"https://examob.com/assets/share.jpg","sameAs":"https://www.meta.com/experiences/i-am-watchman-night-guard-horror-vr/1447449721794754/","author":{"@type":"Organization","name":"Examob","url":"https://examob.com/"},"publisher":{"@type":"Organization","name":"Examob"}}
+</script>
+<link rel="preload" href="assets/inter-display-900.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#main" aria-label="Examob home"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 5h26v4H3z" fill="#E8EEF2"/><path d="M6 12h20v16H6z" fill="none" stroke="#E8EEF2" stroke-width="2.500"/><path d="M10 16h8v7h-8z" fill="#D99B52"/></svg><span>Examob</span></a>
+  <nav class="nav" id="nav" aria-label="Main">
+    <a href="#games">Games</a>
+    <a href="#pre-register">Pre-Register</a>
+    <a href="#lore">Lore</a>
+    <a href="#studio">Studio</a>
+    <a href="press-kit.html">Press</a>
+  </nav>
+  <button class="icon-btn sound" type="button" aria-pressed="false" aria-label="Sound">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.800" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.500v5h3.500L12 18.500v-13L7.500 9.500z"/><path class="on" d="M15.500 9a4.500 4.500 0 0 1 0 6M18 6.500a8 8 0 0 1 0 11"/><path class="off" d="m16 9.500 5 5m0-5-5 5"/></svg>
+  </button>
+  <button class="icon-btn menu-btn" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menu">
+    <svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.800" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+  </button>
+  <a class="btn btn-main" data-link="store" href="https://www.meta.com/experiences/i-am-watchman-night-guard-horror-vr/1447449721794754/">Wishlist on Meta Quest</a>
+</div></header>
+<main id="main">
+<section class="hero" aria-labelledby="title">
+  <picture><source media="(max-width:48rem)" srcset="assets/gate-tall.jpg"><img src="assets/gate-wide.jpg" width="2200" height="1238" fetchpriority="high" alt="A lit guard booth beside a lowered barrier on a snow-covered road at night. Someone is standing under the street lamp in the distance."></picture>
+  <canvas class="snow" aria-hidden="true"></canvas>
+  <div class="wrap hero-copy">
+    <h1 id="title"><span class="small">I AM</span> <span>WATCHMAN</span></h1>
+    <p>You guard the gate until dawn. Not everyone who comes to the window is a person.</p>
+    <div class="btn-row"><button class="btn btn-main" type="button" data-register>Pre-Register Now</button><a class="btn btn-ghost" href="#trailer">Watch Trailer</a></div>
+  </div>
+  <div class="wrap" style="width:100%"><div class="clock" role="timer" aria-label="Time until launch">
+    <div class="digits" aria-hidden="true"><div><b data-unit="days">00</b><span>days</span></div><div><b data-unit="hours">00</b><span>hours</span></div><div><b data-unit="minutes">00</b><span>minutes</span></div><div><b data-unit="seconds">00</b><span>seconds</span></div></div>
+    <span class="sr" id="clock-spoken"></span>
+    <p><strong>Coming <span data-window>February 2027</span></strong><span id="clock-note"></span></p>
+  </div></div>
+</section>
+
+<section class="block check" id="checkpoint" aria-labelledby="check-h"><div class="wrap">
+  <div class="head reveal"><h2 id="check-h">Three visitors. Your stamp.</h2><p class="lede">Work a short shift at the gate. Look at each visitor, read what they hand you, then decide whether they come in.</p></div>
+  <div class="desk reveal">
+    <div class="window" id="visitor"></div>
+    <div class="docs"><div class="permit" id="permit"></div></div>
+    <div class="console">
+      <div>
+        <div class="inspect" role="group" aria-label="Inspect"><button type="button" data-look="face" aria-pressed="false">Face</button><button type="button" data-look="permit" aria-pressed="false">Permit</button><button type="button" data-look="parcel" aria-pressed="false">Parcel</button></div>
+        <p class="readout" id="readout" role="status"></p>
+      </div>
+      <div>
+        <div class="stamps" role="group" aria-label="Stamp the permit"><button class="stamp allow" type="button" data-stamp="allow" aria-label="Allow: let the visitor through">ALLOW</button><button class="stamp deny" type="button" data-stamp="deny" aria-label="Deny: turn the visitor away">DENY</button><button class="stamp report" type="button" data-stamp="report" aria-label="Report: call it in">REPORT</button></div>
+        <div class="verdict" id="verdict" role="status"></div>
+      </div>
+    </div>
+  </div>
+  <ul class="orders reveal"><li><b>Allow</b> when the face, the permit and the parcel agree.</li><li><b>Deny</b> when the paperwork is wrong.</li><li><b>Report</b> when the paperwork is right and the visitor is not.</li></ul>
+</div></section>
+
+<section class="block" id="games" aria-labelledby="games-h"><div class="wrap">
+  <div class="head reveal"><h2 id="games-h">One booth, one night, one set of rules</h2><p class="lede">I Am Watchman puts you in the guard booth of a wealthy small town in deep winter. It is your first night on the job.</p></div>
+  <div class="features">
+    <article class="feat lead reveal"><img src="assets/booth-window.jpg" width="1400" height="1000" loading="lazy" alt="The guard booth up close, warm light behind frosted glass"><h3>Your world is the size of a window</h3><p>The road, the barrier and the people come to you. Lean in to read a permit, look up to check a face, and decide what you just saw.</p></article>
+    <article class="feat side reveal"><h3>Couriers, parcels, faces</h3><p>Compare what people say with what they carry. Most of them only want to get home.</p></article>
+    <article class="feat side reveal"><h3>Horror that stays quiet</h3><p>No gore. The fear is in a detail that was different an hour ago, and in whether you noticed.</p></article>
+    <article class="feat third reveal"><h3>Follow the rules</h3><p>The booth has standing orders. They're there for a reason, even the odd ones.</p></article>
+    <article class="feat third reveal"><h3>Last until dawn</h3><p>The shift ends when the sun comes up. Until then, the gate is yours.</p></article>
+    <article class="feat third reveal"><h3>Made for Meta Quest</h3><p>Put on the headset and take your post. You don't need a PC.</p></article>
+  </div>
+</div></section>
+
+<section class="trailer" id="trailer" aria-labelledby="trailer-title">
+  <img src="assets/gate-road.jpg" width="1800" height="1013" loading="lazy" alt="The barrier seen from the road, with the booth lit behind it">
+  <div class="over"><h2 id="trailer-title">The trailer is on its way</h2><p class="lede" id="trailer-text">In the meantime, you can wishlist the game on Meta Quest.</p><button class="btn btn-main" id="play" type="button" hidden>Play trailer</button></div>
+</section>
+
+<section class="block" id="lore" aria-labelledby="lore-h"><div class="wrap lore">
+  <div class="reveal"><h2 id="lore-h">The last guard kept a logbook</h2><p class="lede" style="margin-top:1.1rem">It was in the desk drawer when you started. The handwriting is neat until the final week.</p></div>
+  <div>
+    <article class="log reveal"><h3>Night of 9 January</h3><ul>
+      <li><time>21:05</time><span>Took over the booth. Stove works. Minus fourteen.</span></li>
+      <li><time>22:30</time><span>Courier, two parcels. Allowed.</span></li>
+      <li><time>00:50</time><span>Man under the street lamp. Waiting for someone, I think.</span></li>
+      <li><time>02:15</time><span>Still there. Went out to ask if he was cold. No footprints but mine.</span></li>
+      <li><time>02:20</time><span>He is closer to the barrier now.</span></li></ul></article>
+    <div class="sealed">
+      <div class="shut" id="shut"><h3>The next page is sealed</h3><p>Reach clearance level 3 to read it: explore the site, finish the inspection and visit the trailer.</p><p><a href="#checkpoint">Start the inspection</a></p></div>
+      <div id="opened" hidden><img data-src="assets/sealed-frame.jpg" width="1600" height="1000" alt="The booth with its lights out. The figure from under the street lamp is standing at the barrier, facing the window."><div class="open-copy"><h3>03:12</h3><p>The lamp in the booth went out by itself. I can see him properly now. He has my coat on.</p><p>Whoever reads this: he will have good papers. Look at the glass.</p></div></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="reg" id="pre-register" aria-labelledby="reg-h"><div class="wrap">
+  <div><h2 id="reg-h">Get your clearance pass</h2><p class="lede">Pre-register for a watchman ID of your own, then wishlist the game on the Meta Quest store.</p></div>
+  <div class="btn-row"><button class="btn btn-main" type="button" data-register>Pre-Register Now</button><a class="btn btn-ghost" data-link="store" href="https://www.meta.com/experiences/i-am-watchman-night-guard-horror-vr/1447449721794754/">Wishlist on Meta Quest</a></div>
+</div></section>
+
+<section class="block" id="studio" aria-labelledby="studio-h"><div class="wrap">
+  <div class="studio-top"><h2 id="studio-h" class="reveal">Examob makes and publishes games for VR</h2><div class="reveal"><p class="lede">We're an independent studio. We like small places with a lot in them: a room you can learn by heart, objects that behave the way your hands expect, and a reason to look twice.</p><p class="lede">We'd rather make one place feel real than build a large one that doesn't.</p></div></div>
+  <ul class="slate reveal">
+    <li><h3>I Am Watchman</h3><p>Psychological horror in a snowbound guard booth, for Meta Quest.</p><span class="state now" data-window>February 2027</span></li>
+    <li><h3>Untitled project</h3><p>Our next VR game. We'll name it when there's something to show.</p><span class="state">In Development</span></li>
+    <li><h3>Unannounced</h3><p>An early idea we keep going back to.</p><span class="state">Coming Soon</span></li>
+  </ul>
+  <div class="press reveal"><p class="lede">Writing about the game, or making a video? The press kit has the logo, key art and a fact sheet.</p><a class="btn btn-ghost" href="press-kit.html">Open the press kit</a></div>
+</div></section>
+
+<div class="clear"><div class="panel" id="clear-panel" hidden><ul><li data-task="explore"><span>Explore three sections<span class="sr"></span></span></li><li data-task="inspect"><span>Finish the inspection<span class="sr"></span></span></li><li data-task="trailer"><span>Visit the trailer<span class="sr"></span></span></li></ul><p id="clear-hint"></p></div>
+<button id="clear-btn" type="button" aria-expanded="false" aria-controls="clear-panel"><span class="pips" aria-hidden="true"><i></i><i></i><i></i></span><span id="clear-label">Clearance level 1</span></button><span class="sr" id="clear-live" role="status"></span></div>
+
+<dialog id="register" aria-labelledby="reg-title">
+  <button class="icon-btn close" type="button" data-close aria-label="Close"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.800" stroke-linecap="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
+  <h2 id="reg-title">Pre-register</h2>
+  <p class="lede" id="reg-intro" style="margin-top:.6rem">You'll get a clearance pass with your own watchman ID.</p>
+  <form class="form" novalidate>
+    <p class="note" id="preview-note" hidden>Email sign-up isn't connected yet. You can still make a pass, but your address won't be sent or saved.</p>
+    <label for="email">Email<input id="email" type="email" name="email" autocomplete="email" required aria-describedby="email-err"><span class="err" id="email-err" data-msg="Enter a full email address, like name@example.com."></span></label>
+    <label for="headset">Which headset do you play on?<select id="headset" name="headset"></select></label>
+    <label class="tick" for="agree"><input id="agree" type="checkbox" required aria-describedby="agree-err"><span>I'm 13 or older and I agree to get launch emails about I Am Watchman. I can unsubscribe at any time. See the <a href="privacy-policy.html" target="_blank" rel="noopener">privacy policy</a>.<br><span class="err" id="agree-err" data-msg="Tick this box to continue."></span></span></label>
+    <button class="btn btn-main" type="submit">Pre-register</button><p class="err" id="reg-status" role="alert"></p>
+  </form>
+  <div id="pass-view" hidden>
+    <div class="pass"><div class="edge" aria-hidden="true"></div><div class="face"><strong>Clearance Pass</strong><dl><div><dt>Watchman ID</dt><dd class="id" id="pass-id"></dd></div><div><dt>Headset</dt><dd id="pass-headset"></dd></div><div><dt>Issued</dt><dd id="pass-date"></dd></div></dl></div></div>
+    <p class="lede" id="pass-note" style="margin-bottom:1.25rem"></p>
+    <div class="btn-row"><button class="btn btn-ghost" type="button" id="copy-id" aria-live="polite">Copy ID</button><a class="btn btn-main" data-link="store" href="https://www.meta.com/experiences/i-am-watchman-night-guard-horror-vr/1447449721794754/">Wishlist on Meta Quest</a></div>
+    <p style="margin-top:1rem"><button type="button" id="forget-pass" style="background:none;border:0;padding:.5rem 0;text-decoration:underline;color:var(--ice)">Delete this pass and start again</button></p>
+  </div>
+</dialog>
+</main>
+<footer class="foot"><div class="wrap">
+  <div class="cols">
+    <div>
+      <a class="brand" href="#main" aria-label="Examob home"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 5h26v4H3z" fill="#E8EEF2"/><path d="M6 12h20v16H6z" fill="none" stroke="#E8EEF2" stroke-width="2.500"/><path d="M10 16h8v7h-8z" fill="#D99B52"/></svg><span>Examob</span></a>
+      <p>Independent VR game developer and publisher.</p>
+      <a class="btn btn-ghost" data-link="store" href="https://www.meta.com/experiences/i-am-watchman-night-guard-horror-vr/1447449721794754/">See it on the Meta Quest store</a>
+    </div>
+    <nav aria-label="Site"><h2>Site</h2><ul>
+      <li><a href="#games">Games</a></li><li><a href="#lore">Lore</a></li><li><a href="#studio">Studio</a></li><li><a href="press-kit.html">Press kit</a></li><li><a href="support.html">Support and contact</a></li></ul></nav>
+    <nav aria-label="Legal"><h2>Legal</h2><ul>
+      <li><a href="privacy-policy.html">Privacy policy</a></li><li><a href="privacy-policy.html#delete">Delete my data</a></li><li><a href="terms-of-service.html">Terms of service</a></li><li><a href="cookie-policy.html">Cookie policy</a></li></ul></nav>
+    <nav aria-label="Social" id="social" hidden><h2>Follow</h2><ul></ul></nav>
+  </div>
+  <p class="fine">© Examob. All rights reserved. Meta Quest is a trademark of Meta Platforms, Inc. Examob is an independent developer and is not affiliated with Meta.</p>
+</div></footer>
+<aside class="consent" id="consent" aria-label="Cookie choice" hidden>
+  <p>This site saves a few settings on your device so it works. Optional analytics stay off unless you allow them. <a href="cookie-policy.html">Cookie policy</a></p>
+  <div class="btn-row"><button class="btn btn-ghost" type="button" data-consent="essential">Essential only</button><button class="btn btn-ghost" type="button" data-consent="all">Allow analytics</button></div>
+</aside>
+<script src="assets/config.js"></script>
+<script src="assets/site.js"></script>
+<script src="assets/home.js"></script>
+<script src="assets/checkpoint.js"></script>
+</body>
+</html>

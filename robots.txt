@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://examob.com/sitemap.xml
